@@ -15,3 +15,6 @@ Gemfile.lock
 
 # rspec failure tracking
 .rspec_status
+
+# Postman collections
+*.postman_collection.json
